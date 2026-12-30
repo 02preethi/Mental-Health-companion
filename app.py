@@ -94,7 +94,7 @@ with app.app_context():
     db.create_all()
 
 # GOOGLE GEMINI api
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyAr5GtWPx_lZMSnsyxssZPGECitsrofXy0")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY",)
 genai.configure(api_key=GEMINI_API_KEY)
 
 generation_config = {
